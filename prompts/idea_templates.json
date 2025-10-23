@@ -1,0 +1,22 @@
+{
+  "templates": [
+    "{format} for {audience}: {concept}",
+    "An app that {verb} {audience} using {tech}",
+    "A physical product that helps {audience} {pain_point} by {mechanic}",
+    "{genre} story about {concept} with a twist of {twist}",
+    "A challenge that encourages {audience} to {action} using {constraint}"
+  ],
+  "lists": {
+    "concepts": ["shared micro-learning", "ambient reminders", "micro-mentorship", "urban gardening", "memory timecapsule"],
+    "audiences": ["students", "remote teams", "busy parents", "seniors", "digital nomads"],
+    "verbs": ["connects", "helps", "automates", "visualizes"],
+    "tech": ["a smartphone app", "AR", "blockchain", "voice assistants", "a tiny IoT device"],
+    "pain_points": ["forgetting routines", "wasting food", "loneliness", "distraction"],
+    "mechanics": ["gamification", "subscription boxes", "peer feedback", "sensor triggers"],
+    "genres": ["sci-fi", "rom-com", "mystery", "slice-of-life"],
+    "twists": ["time travel", "an unreliable narrator", "a silent protagonist", "reversed roles"],
+    "actions": ["create short videos", "teach a skill in 5 minutes", "design sketches"],
+    "constraints": ["using only recycled materials", "with a 24-hour limit", "without any code"],
+    "formats": ["micro-course", "newsletter", "interactive map", "browser extension", "widget"]
+  }
+}
